@@ -27,3 +27,16 @@ tenho interesse em tecnologia, programação e inovação.
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+
+---
+##  conhecimentos em desenvolvimento 
+
+- Lógica de programação
+- planejar e administrar banco de dados
+- Desenvolver e organizar interface gráfica para aplicações desktop
+- programar aplicativos computacionais com integração de bancos de dados para desktop .
+- gerenciar a configuração e versionamento do software
+- Executar textos e realizar melhorias em aplicativos computacionais desktop
+- FrontEnd
+-   backend
+-   desenvolver e organizar interface gráficos para dispositivos moveis 
